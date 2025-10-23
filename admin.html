@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel de Administração</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Painel de Administração</h1>
+    <nav>
+      <a href="index.html">Ver notícias</a>
+      <button onclick="logout()">Sair</button>
+    </nav>
+    <p>Logado como: <span id="usuario-nome"></span></p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Publicar Nova Notícia</h2>
+      <form id="form-noticia">
+        <input type="text" id="titulo" placeholder="Título da notícia" required />
+        <textarea id="conteudo" placeholder="Conteúdo da notícia" required></textarea>
+        <input type="file" id="imagem" accept="image/*" />
+        <button type="submit">Publicar</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Notícias Publicadas</h2>
+      <div id="noticias-container"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Portal de Notícias</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
